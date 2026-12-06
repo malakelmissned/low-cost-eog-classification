@@ -16,7 +16,9 @@ This project validates a low-cost, two-channel electrooculography (EOG) system b
 3. Results (confusion matrices, accuracy, per-class sensitivity, Cohen's kappa) are saved to `results/`.
 
 ## Software and versions
-- MATLAB R2018b (university licence) with the Signal Processing Toolbox
+- MATLAB R2018a (9.4), university licence
+  - Signal Processing Toolbox 8.0 (filtering, spectral analysis)
+  - Statistics and Machine Learning Toolbox 11.3 (confusion matrix, Cohen's kappa, confidence intervals)
 - Arduino IDE 2.x (firmware for data acquisition)
 - Zotero 10.0.10 (reference management)
 
